@@ -40,3 +40,7 @@ Step 2) Include 'DARTIS/inc.php'
 Step 3) Start creating some objects and executing the functions inside them
 
 ***
+
+> See example function usage in [DARTIS/DARTIS.php](https://github.com/pdglobal/DARTIS-PHP/blob/master/DARTIS.php)
+
+***
