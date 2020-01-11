@@ -1,3 +1,4 @@
+# Composer
 ***
 
 
@@ -17,5 +18,25 @@ Step 5) Add the following namespaces below the line you just added(but before an
 
 Step 6) Start creating some objects and executing the functions inside them
 
+
+***
+
+# Clone (.zip or .tar.gz)
+***
+
+
+Step 1) 
+
+> Download this repository as a zip, then extract it to webroot/DARTIS
+
+# OR
+
+> Use git at the commandline to clone the repository into webroot/DARTIS
+
+
+Step 2) Include 'DARTIS/inc.php'
+> #include "DARTIS/inc.php";
+
+Step 3) Start creating some objects and executing the functions inside them
 
 ***
