@@ -10,11 +10,11 @@ Step 3) run
 > php composer require pdglobal/dartis:dev-master
 
 Step 4) In the top of the page(s) where you want to use DARTIS place
-> require 'vendor/autoload.php';
+> require 'vendor/autoload.php';`
 
-Step 5) Add the following namespaces below the line you just added(but before any other code)
+Step 5) Add the following namespace below the line you just added(but before any other code)
 
-> use pdglobal\dartis\math,pdglobal\dartis\strings,pdglobal\dartis\keys,pdglobal\dartis\construct, pdglobal\dartis\time,pdglobal\dartis\crypt;
+> `use pdglobal\dartis\inc;`
 
 Step 6) Start creating some objects and executing the functions inside them
 
@@ -35,7 +35,7 @@ Step 1)
 
 
 Step 2) Include 'DARTIS/inc.php'
-> #include "DARTIS/inc.php";
+> `#include "DARTIS/inc.php"`;
 
 Step 3) Start creating some objects and executing the functions inside them
 
