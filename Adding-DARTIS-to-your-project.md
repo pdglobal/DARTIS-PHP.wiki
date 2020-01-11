@@ -29,7 +29,7 @@ Step 1)
 
 > Download this repository as a zip, then extract it to webroot/DARTIS
 
-# OR
+## OR
 
 > Use git at the commandline to clone the repository into webroot/DARTIS
 
